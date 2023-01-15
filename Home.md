@@ -9,7 +9,7 @@
 # 目录
 - [简介](https://github.com/JimHans/bgm.res/wiki/简介)
 - [功能介绍](https://github.com/JimHans/bgm.res/wiki/功能介绍)
-- [下载/安装/升级](https://github.com/JimHans/bgm.res/wiki/下载 安装 升级)
+- [下载/安装/升级](https://github.com/JimHans/bgm.res/wiki/下载-安装-升级)
 - [使用教程](https://github.com/JimHans/bgm.res/wiki/使用教程)
 - [开发进度](https://github.com/JimHans/bgm.res/wiki/开发进度)
 - [已知bug](https://github.com/JimHans/bgm.res/wiki/已知bug)
