@@ -7,10 +7,9 @@
 本Wiki旨在让您能够更好地了解本项目，并在向您提供必要的功能介绍、安装与使用说明的同时，尽可能地解答您在使用时遇到的问题，同时向您展示项目的开发进度与现今存在的问题。希望本Wiki能够对您有所帮助。
 
 # 目录
-- [简介](https://github.com/JimHans/bgm.res/wiki/简介)
-- [功能介绍](https://github.com/JimHans/bgm.res/wiki/功能介绍)
+- [bgm.res-简介](https://github.com/JimHans/bgm.res/wiki/bgm.res-简介)
 - [下载/安装/升级](https://github.com/JimHans/bgm.res/wiki/下载-安装-升级)
 - [使用教程](https://github.com/JimHans/bgm.res/wiki/使用教程)
-- [开发进度](https://github.com/JimHans/bgm.res/wiki/开发进度)
 - [已知bug](https://github.com/JimHans/bgm.res/wiki/已知bug)
 - [常见问题](https://github.com/JimHans/bgm.res/wiki/常见问题)
+- [开发进度追踪](https://github.com/JimHans/bgm.res/wiki/开发进度追踪)
