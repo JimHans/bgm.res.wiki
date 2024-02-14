@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/JimHans/bgm.res/master/assets/bgm.res-info.png" width="50%" style='aspect-ratio:0.7'></p>
+<img src="https://raw.githubusercontent.com/JimHans/bgm.res/master/assets/icons/bgm.res-info.png" width="50%" style='aspect-ratio:0.7'></p>
 
 # 欢迎
 欢迎使用bgm.res，一个基于bangumi番组计划API的简洁轻量、多功能、现代化的跨平台本地番剧媒体库管理软件。
