@@ -23,16 +23,16 @@ bgm.res是一个基于`Electron`原生框架，使用<a href="https://bgm.tv/">B
 ## 💻软件截图：
 <table>
   <tr>
-    <td><img src="./screenshots/screenshot1.png" alt="Screenshot 1" style="width: 100%;"></td>
-    <td><img src="./screenshots/screenshot2.png" alt="Screenshot 2" style="width: 100%;"></td>
+    <td><img src="https://raw.githubusercontent.com/JimHans/bgm.res/master/screenshots/screenshot1.png" alt="Screenshot 1" style="width: 100%;"></td>
+    <td><img src="https://raw.githubusercontent.com/JimHans/bgm.res/master/screenshots/screenshot2.png" alt="Screenshot 2" style="width: 100%;"></td>
   </tr>
   <tr>
-    <td><img src="./screenshots/screenshot3.png" alt="Screenshot 3" style="width: 100%;"></td>
-    <td><img src="./screenshots/screenshot4.png" alt="Screenshot 4" style="width: 100%;"></td>
+    <td><img src="https://raw.githubusercontent.com/JimHans/bgm.res/master/screenshots/screenshot3.png" alt="Screenshot 3" style="width: 100%;"></td>
+    <td><img src="https://raw.githubusercontent.com/JimHans/bgm.res/master/screenshots/screenshot4.png" alt="Screenshot 4" style="width: 100%;"></td>
   </tr>
   <tr>
-    <td><img src="./screenshots/screenshot5.png" alt="Screenshot 5" style="width: 100%;"></td>
-    <td><img src="./screenshots/screenshot6.png" alt="Screenshot 6" style="width: 100%;"></td>
+    <td><img src="https://raw.githubusercontent.com/JimHans/bgm.res/master/screenshots/screenshot5.png" alt="Screenshot 5" style="width: 100%;"></td>
+    <td><img src="https://raw.githubusercontent.com/JimHans/bgm.res/master/screenshots/screenshot6.png" alt="Screenshot 6" style="width: 100%;"></td>
   </tr>
 </table>
 
