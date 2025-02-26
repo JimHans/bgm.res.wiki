@@ -20,6 +20,22 @@ bgm.res是一个基于`Electron`原生框架，使用<a href="https://bgm.tv/">B
 
 本软件仍处于测试阶段，功能仍旧不稳定且版本更迭频繁，请酌情试用，感谢。正式版本发布时间待定。
 
+## 💻软件截图：
+<table>
+  <tr>
+    <td><img src="./screenshots/screenshot1.png" alt="Screenshot 1" style="width: 100%;"></td>
+    <td><img src="./screenshots/screenshot2.png" alt="Screenshot 2" style="width: 100%;"></td>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/screenshot3.png" alt="Screenshot 3" style="width: 100%;"></td>
+    <td><img src="./screenshots/screenshot4.png" alt="Screenshot 4" style="width: 100%;"></td>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/screenshot5.png" alt="Screenshot 5" style="width: 100%;"></td>
+    <td><img src="./screenshots/screenshot6.png" alt="Screenshot 6" style="width: 100%;"></td>
+  </tr>
+</table>
+
 # 🎰 当前支持功能
 **本地番剧管理**
 - [x] 添加本地作品库文件夹，自动扫描作品
