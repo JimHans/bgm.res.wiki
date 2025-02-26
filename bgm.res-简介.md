@@ -35,6 +35,9 @@ bgm.res是一个基于`Electron`原生框架，使用<a href="https://bgm.tv/">B
 </table>
 
 # 🎰 当前支持功能
+<table >
+<tr><td style="vertical-align: top;">
+
 **本地番剧扫描与匹配**
 - [x] 添加本地作品库文件夹，自动扫描作品
 - [x] 内置高级刮削器，支持开箱即用的自动作品匹配，匹配成功率超过80%
@@ -44,6 +47,8 @@ bgm.res是一个基于`Electron`原生框架，使用<a href="https://bgm.tv/">B
 - [x] 支持媒体库自动递归扫描
 - [x] 支持新番自动扫描更新EP
 - [x] 支持特典扫描
+
+</td><td style="vertical-align: top;">
 
 **本地番剧查看与管理**
 - [x] 作品库作品全局搜索
@@ -64,11 +69,16 @@ bgm.res是一个基于`Electron`原生框架，使用<a href="https://bgm.tv/">B
 - [ ] *支持作品合集创建*
 - [ ] *支持媒体库排版样式更换*
 
+</td></tr>
+<tr><td style="vertical-align: top;">
+
 **最近观看汇总**
 - [x] 首页展示最近观看作品信息
 - [x] 支持继续播放本话或播放下一话
 - [x] 支持离线存储部分最近观看数据
 - [x] 媒体库支持记录最近观看的30部作品信息
+
+</td><td style="vertical-align: top;">
 
 **做种管理集合**
 - [x] 合入qBittorrnet Web UI展示位，支持链接qBittorrnet管理做种
@@ -76,10 +86,15 @@ bgm.res是一个基于`Electron`原生框架，使用<a href="https://bgm.tv/">B
 - [ ] *基于Web API的全新管理UI*
 - [ ] *Web UI支持自动登录*
 
+</td></tr>
+<tr><td style="vertical-align: top;">
+
 **本地番剧观看**
 - [x] 内置mpv播放引擎，支持单独更新播放器，mpv默认内置Anime4K。
 - [x] 支持自定义mpv配置文件
 - [x] 支持调用外部播放器播放
+
+</td><td style="vertical-align: top;">
 
 **界面**
 - [x] WinUI 3风格设置界面
@@ -90,3 +105,6 @@ bgm.res是一个基于`Electron`原生框架，使用<a href="https://bgm.tv/">B
 - [x] 每日番剧时间表显示
 - [x] OOBE开箱指南
 - [x] 全局Mica/Acrylic效果
+
+</td></tr>
+</table>
