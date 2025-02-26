@@ -18,7 +18,7 @@ bgm.res是一个基于`Electron`原生框架，使用<a href="https://bgm.tv/">B
 - ❌ 拥有太多媒体资源（3000+部），bgm.res暂时可能过于卡顿，我们正在尝试通过诸多方式来提升性能，请耐心等待后续升级。
 - ❌ 在动画资源外，还需要管理游戏、漫画、小说等资源库的用户。bgm.res在当前（至少在1.5版本以内）没有对它们的识别支持。
 
-## 💻软件截图：
+## 💻软件截图
 <table>
   <tr>
     <td><img src="https://raw.githubusercontent.com/JimHans/bgm.res/master/screenshots/screenshot1.png" alt="Screenshot 1" style="width: 100%;"></td>
