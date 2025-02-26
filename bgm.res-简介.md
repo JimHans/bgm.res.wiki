@@ -106,6 +106,7 @@ bgm.res是一个基于`Electron`原生框架，使用<a href="https://bgm.tv/">B
 - [x] 每日番剧时间表显示
 - [x] OOBE开箱指南
 - [x] 全局Mica/Acrylic效果
+- [x] 适用于低性能设备的性能模式
 
 </td></tr>
 </table>
